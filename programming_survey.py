@@ -2,7 +2,7 @@ def main():
     name = "Steven Tenecela"
     print("We want to know if you like programming!")
     print()
-    print("Do you like programming " + name + "?")
+    print("Do you like programming " + name + "!?")
     answer = input()
     print("Great! You said " + answer + "?")
     print("Let's start learning some Python today")
